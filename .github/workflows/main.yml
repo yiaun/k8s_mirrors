@@ -30,7 +30,7 @@ jobs:
           #   docker push registry.cn-shanghai.aliyuncs.com/asvex/$i:$calico_version
           # done
           docker pull ypptec/nascab
-          docker tag ypptec/nascab registry.cn-shanghai.aliyuncs.com/asvex/ypptec/nascab
+          docker tag ypptec/nascab registry.cn-shanghai.aliyuncs.com/asvex/nascab
           docker push registry.cn-shanghai.aliyuncs.com/asvex/nascab
         
           # docker pull k8s.gcr.io/autoscaling/vpa-admission-controller:0.10.0
