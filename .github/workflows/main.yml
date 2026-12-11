@@ -28,7 +28,7 @@ jobs:
           #   docker tag  $podname/$i:$calico_version registry.cn-shanghai.aliyuncs.com/asvex/$i:$calico_version
           #   docker push registry.cn-shanghai.aliyuncs.com/asvex/$i:$calico_version
           # done
-          docker pull busybox
+          docker pull --platform=linux/arm64 busybox
           docker tag busybox registry.cn-shanghai.aliyuncs.com/asvex/busybox
           docker push registry.cn-shanghai.aliyuncs.com/asvex/busybox
           # docker pull k8s.gcr.io/autoscaling/vpa-admission-controller:0.10.0
